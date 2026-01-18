@@ -1,0 +1,9 @@
+{
+  "editor.insertSpaces": true,
+  "editor.formatOnSave": true,
+  "[kotlin]": {
+    "editor.defaultFormatter": "cstef.kotlin-formatter"
+  },
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.configuration.updateBuildConfiguration": "interactive"
+}

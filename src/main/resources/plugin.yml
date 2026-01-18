@@ -1,0 +1,7 @@
+name: Template
+description: Template plugin
+version: "1.0.0"
+main: net.novauniverse.template.TemplatePlugin
+api-version: "1.21"
+authors: [Zeeraa]
+website: https://novauniverse.net/
